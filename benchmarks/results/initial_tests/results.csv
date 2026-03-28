@@ -1,0 +1,3 @@
+timestamp,backend,model,prompt_tokens,prompt_time_s,prompt_tok_s,gen_tokens,gen_time_s,gen_tok_s,wall_time_s,prompt_preview
+2026-03-27T16:53:21.620046,ollama,deepseek-r1:70b-llama-distill-q8_0,83,1.4,59.4,1769,197.4,9.0,199.5,I am building an MSME agent platform for small businesses in India. The platform needs to handle doc
+2026-03-27T16:57:37.893722,lmstudio,deepseek-r1-distill-llama-70b@8bit,91,0.0,N/A,2236,256.3,8.7,256.3,I am building an MSME agent platform for small businesses in India. The platform needs to handle doc
